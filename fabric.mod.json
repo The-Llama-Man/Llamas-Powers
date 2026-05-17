@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "The Llama Man"
+    ],
+    "environment": "*",
+    "id": "llamas_powers",
+    "version": "1.0.0",
+    "name": "Llama's Powers",
+    "description": "This will add in some powers and ways to get them that I think would be fun. Enjoy.",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

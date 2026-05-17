@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "llamas_powers",
+        "pack_format": 15,
+        "description": "This will add in some powers and ways to get them that I think would be fun. Enjoy.",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

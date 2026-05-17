@@ -1,0 +1,21 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="llamas_powers"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Llama's Powers"
+description='''
+This will add in some powers and ways to get them that I think would be fun. Enjoy.
+'''
+
+[[dependencies.llamas_powers]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.5.5,)"
+ordering = "NONE"
+side = "BOTH"
